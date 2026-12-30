@@ -1,0 +1,25 @@
+{
+  "export_file_path": "check/export.ndjson",
+  "use_stdin": false,
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "unpermitted_axiom_hard_error": true,
+  "nat_extension": true,
+  "string_extension": true,
+  "pp_declars": [
+    "IsSelection",
+    "HasSelection",
+    "closedFamily",
+    "StronglyZeroDimensional",
+    "SelectionPowers.question_14",
+    "SelectionPowers.homogeneous_example",
+    "SelectionPowers.powers_of_space",
+    "SelectionPowers.hasSelection_of_closed_power"
+  ],
+  "pp_output_path": "check/nanoda_statements.txt",
+  "pp_to_stdout": false,
+  "print_success_message": true
+}

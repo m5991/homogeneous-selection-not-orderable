@@ -1,0 +1,9 @@
+A homogeneous metrizable space with a continuous selection for its nonempty closed subsets that is not orderable
+
+This repository contains three definitions (IsSelection, HasSelection, closedFamily)
+whose code is copied unchanged (without the comments) from Formal Conjectures, https://github.com/google-deepmind/formal-conjectures,
+file FormalConjectures/Books/OpenProblemsInTopologyII/Chapter17.lean,
+Copyright 2026 The Formal Conjectures Authors, Apache License, Version 2.0.
+
+The part of the Lean file in the namespace SelectionDimension is taken from
+https://github.com/m5991/closed-set-selection-positive-dimension, Apache License, Version 2.0.
